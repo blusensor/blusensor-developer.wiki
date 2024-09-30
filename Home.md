@@ -1,1 +1,1 @@
-Welcome to the blusensor-developer wiki!
+Welcome to the bluSensor® Developer Wiki!
