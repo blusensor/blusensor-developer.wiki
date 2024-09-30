@@ -37,11 +37,11 @@ Once your configuration is finished, you need to restart the device. You can che
 
 The default password is "123456", but you can change that anytime.
 
-<img src="blusensor_aiq_admin.png" width="800">
+<img src="https://github.com/blusensor/blusensor-developer/blob/main/zdn/blusensor_aiq_admin.png" width="800">
 
 ## Configure Internet of Things 
 
-<img src="blusensor_aiq_admin_dashboard.png" width="800">
+<img src="https://github.com/blusensor/blusensor-developer/blob/main/zdn/blusensor_aiq_admin_dashboard.png" width="800">
 
 ## Configure Wi-Fi on your sensor
 You need to connect your sensor to a Wi-Fi network. This can be done on the first page of the admin dashboard or you can use our app for iOS and Android
@@ -49,7 +49,7 @@ You need to connect your sensor to a Wi-Fi network. This can be done on the firs
 ## MQTT broker "mosquitto" default config
 If you are using mosquitto with its default configuration (non-TLS) you need to configure your sensor like this
 
-<img src="blusensor_aiq_admin_mosquitto.png" width="800">
+<img src="https://github.com/blusensor/blusensor-developer/blob/main/zdn/blusensor_aiq_admin_mosquitto.png" width="800">
 
 ## Sensor Interval
 
@@ -219,20 +219,9 @@ We can recommend MQTT X!
 https://mqttx.app/
 
 #### MQTT X - Configuration (Broker)
-<img src="screenshot_mqttx_config_new.jpg" width="800">
+<img src="https://github.com/blusensor/blusensor-developer/blob/main/zdn/blusensor_mqttx_config_new.jpg" width="800">
 
 #### MQTT X - Sensor Data (Topics)
-<img src="screenshot_mqttx_topics.jpg" width="800">
+<img src="https://github.com/blusensor/blusensor-developer/blob/main/zdn/blusensor_mqttx_topics.jpg" width="800">
 
 
-# Support
-
-Having trouble with bluSensor® API or need development support? 
-
-You will get direct support from our **core development team** (free of charge)!
-
-You can contact us anytime at support@blusensor.com
-
-You need a sensor type that is not listed yet?
-
-Just drop us an email!
