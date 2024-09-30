@@ -1,5 +1,3 @@
-# bluSensor® Bluetooth Low Energy API
-
 ## Introduction
 
 You can use any Bluetooth Low Energy API to access sensor data, download logged data, configure alarms, and much more on our bluSensor® devices. 
