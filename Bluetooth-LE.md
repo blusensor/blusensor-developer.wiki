@@ -467,7 +467,8 @@ int aiq = (int) sensorData[8];
 
 There are many tools available for iOS and Android that you can use for testing and development.
 
-<img src="screenshot_ble_tool.jpg" width="400">
+
+<img src="https://github.com/blusensor/blusensor-developer/blob/main/zdn/blusensor_ble_tool.jpg" width="400">
 
 Here are some of the tools available:
 * BLExplr (iOS)
